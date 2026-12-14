@@ -1,0 +1,59 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Satish Singh",
+    "email": "singh7777satish@gmail.com",
+    "description": "I built and maintain Aether, a native code editor written in C and SDL3.",
+    "webpageUrl": {
+      "url": "https://github.com/7777Satish"
+    }
+  },
+  "projects": [
+    {
+      "guid": "aether",
+      "name": "Aether",
+      "description": "Aether is a desktop code editor for developers who want AI in their workflow without giving up control of their code. It's a native editor written in C with SDL3, with a file explorer, tabs, syntax highlighting and multi-cursor editing, and it's open source under the MIT license.\n\nThe AI workflow proposed for this grant is built around two rules. Your code stays on your machine unless you choose otherwise, and nothing in your files changes until you accept it.\n\nTake a change every developer makes: you alter a function's signature, the callers have to follow, and some of those files are already open with unsaved edits. In Aether you pick the files the assistant can read, describe the change, and get one diff across all of them. You keep one hunk, reject another, and undo anything you applied. The model suggests the patch and Aether applies it.\n\nIt works with a model running on your own machine, which matters if you're on client code under NDA or company code you aren't allowed to send anywhere. If you pick a hosted model, Aether shows you exactly what it's about to send. If you want no AI at all, it's a normal editor.\n\nModel output is unreliable, so patches are search/replace blocks, checked against the real file contents before anything is applied. A block that doesn't match shows up as failed, and Aether never guesses where a change goes.",
+      "webpageUrl": {
+        "url": "https://github.com/7777Satish/Aether"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/7777Satish/Aether"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "developer-tools",
+        "code-editor",
+        "c",
+        "ai"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "grant-disbursement",
+        "type": "other",
+        "description": "Grant disbursement details can be arranged privately with the maintainer."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "aether-ai-workflow",
+        "status": "active",
+        "name": "AI-assisted editing in Aether",
+        "description": "I'm requesting a one-time grant of ₹1,20,000 for three months of full-time development.\n\nMonth 1: Connect local and hosted models, add file selection and preview what gets sent.\nMonth 2: Validate search/replace patches against file contents and build the diff review screen.\nMonth 3: Apply and undo hunks without losing unsaved edits, add tests and setup docs, and release Linux, Windows and macOS binaries.\n\nAll work will be published under Aether's existing MIT license.",
+        "amount": 120000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "grant-disbursement"
+        ]
+      }
+    ]
+  }
+}
